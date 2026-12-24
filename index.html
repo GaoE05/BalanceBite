@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f7f3">
+  <title>衡食 BalanceBite · 一日餐盘</title>
+  <meta name="description" content="搭配一日三餐，预览食物替换对全天能量和营养的影响。">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="foods.js"></script>
+  <script defer src="nutrition.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a href="#plate" class="brand"><img src="assets/mark.svg" alt="">衡食 <b>BalanceBite</b></a>
+    <nav aria-label="主导航">
+      <a href="#plate"><i data-icon="plate"></i>一日餐盘</a>
+      <a href="#plan"><i data-icon="chart"></i>营养方案</a>
+      <a href="#compare"><i data-icon="compare"></i>食物对比</a>
+    </nav>
+    <div class="tools">
+      <button class="icon" data-act="help" aria-label="使用帮助与数据来源" title="使用帮助与数据来源"><i data-icon="help"></i></button>
+      <button id="account" data-act="account"></button>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+<footer class="wrap"><span>衡食 BalanceBite　·　饮食规划与营养教育</span>
+  <button data-act="help">计算说明与数据来源</button>
+</footer>
+<dialog id="modal" aria-labelledby="dialog-title"></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<noscript>请启用 JavaScript 以搭配餐盘。</noscript>
+</body>
+</html>
